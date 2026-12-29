@@ -191,6 +191,11 @@ exclude:
   - vendor
   - docs
   - tools
+  - cv_zhao_yaomin-v3.pdf
+  - 履历照-1-灰色.jpg
+  - files/cv.pdf
+  - CLAUDE.md
+  - AGENTS.md
 keep_files:
   - .git
   - .svn

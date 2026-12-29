@@ -25,7 +25,11 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 
-# Local source assets (processed copies live in images/ and files/)
+# Private originals and the former CV download
 履历照-1-灰色.jpg
 cv_zhao_yaomin-v3.pdf
+/files/cv.pdf
+
+# Local maintenance guides
 CLAUDE.md
+AGENTS.md
